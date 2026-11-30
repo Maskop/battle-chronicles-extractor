@@ -27,6 +27,8 @@ python3 battle-chronicles-extract.py [arguments]
 
 The script accepts arguments to specify the cookie file, output path, and account filter.
 
+First go to battle chronicles, there click on the extension and select export and export as JSON (will be copied to your clipboard). From there use one of these methods to continue.
+
 ### Basic Usage (Uses default 'cookies.json' and outputs to 'genshin_roster_full.json')
 
 ```bash
