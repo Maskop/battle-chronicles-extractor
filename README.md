@@ -3,14 +3,14 @@
 This script scrapes the Genshin Impact character roster, equipment, stats, and talents from the HoYoLAB Battle Chronicle using a provided JSON file containing HoYoLAB authentication cookies.
 
 ## Features
-• Extracts character roster data including base stats, total stats, weapon details, artifact sets, and learned talents.
-• Handles multi-account support by binding cookies to specific game roles.
-• Fetches data in chunks to handle large rosters efficiently.
+- Extracts character roster data including base stats, total stats, weapon details, artifact sets, and learned talents.
+- Handles multi-account support by binding cookies to specific game roles.
+- Fetches data in chunks to handle large rosters efficiently.
 
 ## Prerequisites
-• Python 3.7 or newer.
-• Install dependencies: pip install -r requirements.txt
-• The script requires the 'requests' and 'pandas' libraries.
+- Python 3.7 or newer.
+- Install dependencies: pip install -r requirements.txt
+- The script requires the 'requests' and 'pandas' libraries.
 
 ## Installation
 
