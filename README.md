@@ -9,7 +9,8 @@ This script scrapes the Genshin Impact character roster, equipment, stats, and t
 
 ## Prerequisites
 • Python 3.7 or newer.
-• Standard library only. No external dependencies are required.
+• Install dependencies: pip install -r requirements.txt
+• The script requires the 'requests' and 'pandas' libraries.
 
 ## Installation
 
